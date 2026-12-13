@@ -60,3 +60,13 @@
 
 
 </div>
+
+<div align="center">✦ ───────────────────────────────────── ✦</div>
+
+<br>
+
+```
+┌──(primera㉿github)-[~/magic]
+└─$ exit
+  ✦ see you in the next spell ✦
+```

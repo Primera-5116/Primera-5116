@@ -16,8 +16,7 @@
   "affil"    : "Student @ Theory of Machine Learning Lab",
   "interests": ["driving", "car modding", "ordinary magician"],
   "research" : ["machine learning", "theory", "implementation"],
-  "familiar" : "Claude",
-  "muse"     : "Muse Spark"
+  "familiar" : ["Claude", "Muse"]
 }
 ```
 

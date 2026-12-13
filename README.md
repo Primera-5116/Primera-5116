@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=26&duration=3000&pause=1000&color=D4A040&center=true&vCenter=true&width=600&lines=%E2%9C%A6+whoami+%E2%9C%A6;an+ordinary+programmer;Hello%2C+Internet-+%E2%98%85" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=26&duration=3000&pause=1000&color=D4A040&center=true&vCenter=true&width=600&lines=%E2%9C%A6+whoami+%E2%9C%A6;Faceless+Developer;Hello%2C+Internet-+%E2%98%85" alt="Typing SVG" />
 
 </div>
 
@@ -28,7 +28,9 @@
 <p>
   <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=D4A040"/>
   <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=D4A040"/>
+  <img src="https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=D4A040"/>
   <img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=D4A040"/>
+  <img src="https://img.shields.io/badge/Cloudflare-0d1117?style=for-the-badge&logo=cloudflare&logoColor=D4A040"/>
   <img src="https://img.shields.io/badge/LaTeX-0d1117?style=for-the-badge&logo=latex&logoColor=D4A040"/>
   <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=D4A040"/>
 </p>

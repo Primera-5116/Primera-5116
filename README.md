@@ -13,7 +13,7 @@
   "name"     : "Primera-5116",
   "call_me"  : "プリメラ",
   "role"     : "a Faceless Developer",
-  "affil"    : "Researcher @ Theory of Machine Learning Lab",
+  "affil"    : "Student @ Theory of Machine Learning Lab",
   "interests": ["driving", "car modding", "ordinary magician"],
   "research" : ["machine learning", "theory", "implementation"]
 }

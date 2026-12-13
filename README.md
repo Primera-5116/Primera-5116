@@ -15,7 +15,6 @@
   "role"     : "a Faceless Developer",
   "affil"    : "Student @ Theory of Machine Learning Lab",
   "interests": ["driving", "car modding", "ordinary magician"],
-  "research" : ["machine learning", "theory", "implementation"],
   "familiar" : ["Claude", "Muse"]
 }
 ```
